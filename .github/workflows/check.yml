@@ -16,12 +16,6 @@ jobs:
       - run: npx playwright install --with-deps chromium firefox
       - run: npm run test:chromium
       - run: npm run test:firefox
-      - run: npm run package:standalone
-      - run: tar -czf dojo-lms-lite-linux-x64.tar.gz -C release .
-      - uses: actions/upload-artifact@v4
-        with:
-          name: dojo-lms-lite-linux-x64
-          path: dojo-lms-lite-linux-x64.tar.gz
       - uses: actions/upload-artifact@v4
         if: failure()
         with:
