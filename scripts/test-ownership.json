@@ -1,1 +1,28 @@
-{"tests/e2e/lms.spec.ts":["accounts","course-authoring","learning","homework","course-catalog"],"tests/api/security.spec.ts":["accounts","course-roster","course-files","course-authoring"]}
+{
+  "tests/e2e/lms.spec.ts": [
+    "accounts",
+    "course-authoring",
+    "learning",
+    "homework",
+    "course-catalog"
+  ],
+  "tests/api/security.spec.ts": [
+    "accounts",
+    "course-roster",
+    "course-files",
+    "course-authoring"
+  ],
+  "tests/e2e/admin-student-parallel-test.spec.ts": [
+    "accounts",
+    "course-authoring",
+    "course-catalog",
+    "learning"
+  ],
+  "tests/e2e/login-logout-validation.spec.ts": ["accounts"],
+  "tests/e2e/admin-student-publish-section.spec.ts": [
+    "accounts",
+    "course-authoring",
+    "course-catalog",
+    "learning"
+  ]
+}

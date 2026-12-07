@@ -18,4 +18,21 @@ export default defineConfig({
     reuseExistingServer: false,
     timeout: 30000,
   },
+
+  /* Configure projects for major browsers */
+  projects: [
+    {
+      name: "chromium",
+      use: {
+        ...devices["Desktop Chrome"],
+      },
+    },
+
+    {
+      name: "firefox",
+      use: {
+        ...devices["Desktop Firefox"],
+      },
+    },
+  ],
 });
